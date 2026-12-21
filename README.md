@@ -11,7 +11,7 @@ How to make Fastfetch animated in Fish shell
 ![Tool](https://img.shields.io/badge/Tool-Fastfetch-blue?style=for-the-badge)
 ![Dependency](https://img.shields.io/badge/ImageMagick-Required-orange?style=for-the-badge)
 
-<video src="https://github.com/user-attachments/assets/3edb236d-77cd-4219-8ef8-a4760ad9ce31" controls="controls" style="max-width: 100%;"></video>
+<video src="" controls="controls" style="max-width: 100%;"></video>
 
 https://github.com/user-attachments/assets/3edb236d-77cd-4219-8ef8-a4760ad9ce31
 
