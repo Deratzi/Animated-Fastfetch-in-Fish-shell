@@ -13,6 +13,8 @@ How to make Fastfetch animated in Fish shell
 
 <video src="https://github.com/user-attachments/assets/3edb236d-77cd-4219-8ef8-a4760ad9ce31" controls="controls" style="max-width: 100%;"></video>
 
+https://github.com/user-attachments/assets/3edb236d-77cd-4219-8ef8-a4760ad9ce31
+
 ## Dependencies
 
 - **Fish shell**
