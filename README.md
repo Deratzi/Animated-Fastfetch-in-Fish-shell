@@ -24,24 +24,24 @@ https://github.com/user-attachments/assets/3edb236d-77cd-4219-8ef8-a4760ad9ce31
 
 ## Setup
 
-First, they should check which GIF is currently in use:
+First, you should check which GIF is currently in use:
 
 ```fish
 ## Setup
 
-First, they should check which GIF is currently in use:
+First, you should check which GIF is currently in use:
 
 ```fish
 grep 'set -l gif' ~/.config/fish/functions/ffgif.fish
 ```
 
-Next, they should open the `~/.config/fish/functions/ffgif.fish` file:
+Next, you should open the `~/.config/fish/functions/ffgif.fish` file:
 
 ```fish
 nano ~/.config/fish/functions/ffgif.fish
 ```
 
-They should delete everything inside and paste this, replacing `mio-akiyama-mio.gif` on the first line with their own filename shown by the previous command:
+You should delete everything inside and paste this, replacing `mio-akiyama-mio.gif` on the first line with their own filename shown by the previous command:
 
 ```fish
 function ffgif
@@ -75,7 +75,7 @@ function ffgif
 end
 ```
 
-They should save with `Ctrl+O`, `Enter`, `Ctrl+X`, and then type `ffgif`.
+You should save with `Ctrl+O`, `Enter`, `Ctrl+X`, and then type `ffgif`.
 
 ## Notes
 
